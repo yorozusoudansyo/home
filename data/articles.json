@@ -3,6 +3,13 @@
   "articles": [
     {
       "source": "YOUTUBE",
+      "title": "社内資料をAIに貼る前に、確かめたい3つのこと",
+      "url": "https://www.youtube.com/watch?v=fVtWPqU53Zw",
+      "date": "2026.11.28",
+      "thumbnail": "https://i.ytimg.com/vi/fVtWPqU53Zw/hqdefault.jpg"
+    },
+    {
+      "source": "YOUTUBE",
       "title": "社内資料、AIに貼っていい？ ChatGPT・Copilotに顧客名を入れる前の3つの確認【第7回】",
       "url": "https://www.youtube.com/watch?v=kIS_9qWe0Rw",
       "date": "2026.11.26",
@@ -67,13 +74,6 @@
       "title": "Excel・PowerPointの顧客名をAIに渡す前に置き換え、あとで戻すツールを作りました",
       "url": "https://note.com/yukisa0814/n/n81d725adbb7f",
       "date": "2026.11.11"
-    },
-    {
-      "source": "NOTE",
-      "title": "AI導入が成功した課で、部下に渡す仕事がなかった｜あいだの人々 第二話「決めた顔」（1）",
-      "url": "https://note.com/yukisa0814/n/n65e89be2ea2f",
-      "date": "2026.11.08",
-      "thumbnail": "https://assets.st-note.com/img/1793540415-QXKoAk5BIwtamGcN36CiZsqg.png"
     },
     {
       "source": "SITE",
