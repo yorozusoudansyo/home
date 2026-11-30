@@ -2,6 +2,20 @@
   "$schema": "Each article: { source: 'NOTE'|'X'|'YOUTUBE'|'SITE', title, url, date 'YYYY.MM.DD', thumbnail (optional URL) }",
   "articles": [
     {
+      "source": "NOTE",
+      "title": "図面をなくす責任者の予定表は、会議で埋まっていた｜あいだの人々 第三話「自分で調べてください」（1）",
+      "url": "https://note.com/yukisa0814/n/n60ab194716b9",
+      "date": "2026.11.29",
+      "thumbnail": "https://assets.st-note.com/img/1795350008-IcjL7sUSZitTQpxqX2MhHEuW.png"
+    },
+    {
+      "source": "YOUTUBE",
+      "title": "会社がCopilotの利用を制限する理由",
+      "url": "https://www.youtube.com/watch?v=X9XcW9b4tdE",
+      "date": "2026.11.29",
+      "thumbnail": "https://i.ytimg.com/vi/X9XcW9b4tdE/hqdefault.jpg"
+    },
+    {
       "source": "YOUTUBE",
       "title": "社内資料をAIに貼る前に、確かめたい3つのこと",
       "url": "https://www.youtube.com/watch?v=fVtWPqU53Zw",
@@ -61,19 +75,6 @@
       "url": "https://www.youtube.com/watch?v=d3N2tqhUzI8",
       "date": "2026.11.14",
       "thumbnail": "https://i.ytimg.com/vi/d3N2tqhUzI8/hqdefault.jpg"
-    },
-    {
-      "source": "YOUTUBE",
-      "title": "AI企画書が通らない理由｜受け取る人の事情を先に聞く【第6回】",
-      "url": "https://www.youtube.com/watch?v=5YMrXw9g-IM",
-      "date": "2026.11.12",
-      "thumbnail": "https://i.ytimg.com/vi/5YMrXw9g-IM/hqdefault.jpg"
-    },
-    {
-      "source": "NOTE",
-      "title": "Excel・PowerPointの顧客名をAIに渡す前に置き換え、あとで戻すツールを作りました",
-      "url": "https://note.com/yukisa0814/n/n81d725adbb7f",
-      "date": "2026.11.11"
     },
     {
       "source": "SITE",
