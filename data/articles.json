@@ -2,6 +2,20 @@
   "$schema": "Each article: { source: 'NOTE'|'X'|'YOUTUBE'|'SITE', title, url, date 'YYYY.MM.DD', thumbnail (optional URL) }",
   "articles": [
     {
+      "source": "YOUTUBE",
+      "title": "見積の返信をAIに頼むなら、顧客名はどうする？",
+      "url": "https://www.youtube.com/watch?v=-6n58JwzvCI",
+      "date": "2026.11.30",
+      "thumbnail": "https://i.ytimg.com/vi/-6n58JwzvCI/hqdefault.jpg"
+    },
+    {
+      "source": "YOUTUBE",
+      "title": "AIに頼んだら、それっぽいページができた。で、それ使えますか？｜Claudeでページ制作を実演【無料Webセミナー】",
+      "url": "https://www.youtube.com/watch?v=tv4JdVl1Jsw",
+      "date": "2026.11.30",
+      "thumbnail": "https://i.ytimg.com/vi/tv4JdVl1Jsw/hqdefault.jpg"
+    },
+    {
       "source": "NOTE",
       "title": "図面をなくす責任者の予定表は、会議で埋まっていた｜あいだの人々 第三話「自分で調べてください」（1）",
       "url": "https://note.com/yukisa0814/n/n60ab194716b9",
@@ -61,20 +75,6 @@
       "title": "AIは決める、人間は責任を取る｜あいだの人々 第二話「決めた顔」（2）",
       "url": "https://note.com/yukisa0814/n/neade4cdcdc23",
       "date": "2026.11.15"
-    },
-    {
-      "source": "YOUTUBE",
-      "title": "AI企画書、AIっぽさより一般論が問題？ #Shorts",
-      "url": "https://www.youtube.com/watch?v=cVrw43AImNI",
-      "date": "2026.11.15",
-      "thumbnail": "https://i.ytimg.com/vi/cVrw43AImNI/hqdefault.jpg"
-    },
-    {
-      "source": "YOUTUBE",
-      "title": "AI資料の後始末は誰がする？｜受け取る側の負担 #Shorts",
-      "url": "https://www.youtube.com/watch?v=d3N2tqhUzI8",
-      "date": "2026.11.14",
-      "thumbnail": "https://i.ytimg.com/vi/d3N2tqhUzI8/hqdefault.jpg"
     },
     {
       "source": "SITE",
