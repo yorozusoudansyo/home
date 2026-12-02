@@ -1,9 +1,6 @@
 name: Update article cards from RSS
 
 "on":
-  schedule:
-    # 21:00 UTC = 06:00 JST（毎日）
-    - cron: "0 21 * * *"
   workflow_dispatch: {}
 
 permissions:
